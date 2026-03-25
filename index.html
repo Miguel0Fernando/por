@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Miguel Fernando - Web Developer especializado em websites e sistemas web modernos com integração de base de dados." />
+  <meta name="keywords" content="Web Developer, Desenvolvimento Web, PHP, Node.js, MySQL, Angola" />
+  <meta name="author" content="Miguel Fernando" />
+  <title>Miguel Fernando — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#hero">MF<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">Sobre</a></li>
+        <li><a href="#projects">Projetos</a></li>
+        <li><a href="#services">Serviços</a></li>
+        <li><a href="#testimonials">Testemunhos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="icon-sun">☀</span>
+          <span class="icon-moon">◑</span>
+        </button>
+        <a href="#contact" class="btn btn-sm">Hire Me</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#about">Sobre</a>
+      <a href="#projects">Projetos</a>
+      <a href="#services">Serviços</a>
+      <a href="#testimonials">Testemunhos</a>
+      <a href="#contact">Contacto</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Disponível para novos projetos
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="line">Miguel</span>
+        <span class="line accent-line">Fernando</span>
+      </h1>
+      <p class="hero-sub reveal">Web Developer &nbsp;|&nbsp; Criando experiências digitais modernas</p>
+      <p class="hero-desc reveal">
+        Especializado em desenvolvimento de websites e sistemas web com foco em <strong>performance</strong>, <strong>design</strong> e <strong>inovação</strong>.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">
+          <span>Ver Projetos</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Contactar</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num" data-count="30">0</span><span>+</span><p>Projetos</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="5">0</span><span>+</span><p>Anos XP</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-count="20">0</span><span>+</span><p>Clientes</p></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="code-window">
+        <div class="window-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="window-title">index.js</span>
+        </div>
+        <pre class="code-content"><code><span class="kw">const</span> <span class="var">miguel</span> = {
+  <span class="prop">role</span>: <span class="str">"Web Developer"</span>,
+  <span class="prop">focus</span>: [
+    <span class="str">"Websites Profissionais"</span>,
+    <span class="str">"Sistemas Web"</span>,
+    <span class="str">"APIs & Databases"</span>,
+  ],
+  <span class="prop">stack</span>: {
+    <span class="prop">frontend</span>: [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>],
+    <span class="prop">backend</span>: [<span class="str">"PHP"</span>, <span class="str">"Node.js"</span>],
+    <span class="prop">database</span>: <span class="str">"MySQL"</span>,
+  },
+  <span class="prop">available</span>: <span class="kw">true</span>,
+};</code></pre>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="avatar-wrap">
+            <div class="avatar-placeholder">
+              <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="80" r="45" fill="var(--accent)" opacity="0.2"/>
+                <circle cx="100" cy="80" r="35" fill="var(--accent)" opacity="0.3"/>
+                <text x="100" y="92" text-anchor="middle" font-family="Syne" font-size="32" font-weight="800" fill="var(--accent)">MF</text>
+                <path d="M30 180 Q100 130 170 180" stroke="var(--accent)" stroke-width="2" fill="none" opacity="0.5"/>
+              </svg>
+            </div>
+            <div class="avatar-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Web Dev
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="mini-card">
+              <span class="mini-icon">⚡</span>
+              <span>Performance First</span>
+            </div>
+            <div class="mini-card">
+              <span class="mini-icon">🎨</span>
+              <span>Design Moderno</span>
+            </div>
+            <div class="mini-card">
+              <span class="mini-icon">🔒</span>
+              <span>Código Seguro</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <div class="section-tag">Sobre Mim</div>
+          <h2 class="section-title">Desenvolvedor apaixonado por <span class="accent">web innovation</span></h2>
+          <p>Sou Miguel Fernando, Web Developer com foco em criar websites e sistemas web modernos que combinam design excepcional com tecnologia robusta. Cada projeto é tratado como uma oportunidade de entregar algo verdadeiramente extraordinário.</p>
+          <p>Especializado em desenvolvimento full-stack web, trabalho com tecnologias modernas para construir soluções digitais que geram resultados reais para empresas e empreendedores.</p>
+          <div class="highlights">
+            <div class="highlight-item">
+              <div class="hi-icon">🌐</div>
+              <div>
+                <strong>Desenvolvimento Web</strong>
+                <p>Websites profissionais e responsivos</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="hi-icon">⚙️</div>
+              <div>
+                <strong>Sistemas Web</strong>
+                <p>Aplicações web com base de dados</p>
+              </div>
+            </div>
+          </div>
+          <div class="skills-section">
+            <h4>Stack Tecnológico</h4>
+            <div class="skills-grid">
+              <div class="skill-tag">HTML5</div>
+              <div class="skill-tag">CSS3</div>
+              <div class="skill-tag">JavaScript</div>
+              <div class="skill-tag">PHP</div>
+              <div class="skill-tag">Node.js</div>
+              <div class="skill-tag">MySQL</div>
+              <div class="skill-tag">Git</div>
+              <div class="skill-tag">GitHub</div>
+            </div>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="sb-label"><span>Frontend (HTML/CSS/JS)</span><span>95%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-label"><span>PHP / Node.js</span><span>85%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="sb-label"><span>MySQL / Databases</span><span>80%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Portfólio</div>
+        <h2 class="section-title">Projetos <span class="accent">Recentes</span></h2>
+        <p class="section-desc">Uma seleção dos meus trabalhos mais impactantes em desenvolvimento web.</p>
+      </div>
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="system">Sistemas Web</button>
+      </div>
+      <div class="projects-grid projects-grid--3col" id="projectsGrid">
+        <!-- Real Projects -->
+        <!-- ESCOLA -->
+        <article class="project-card reveal" data-cat="system">
+          <div class="card-image">
+            <div class="card-placeholder card-screenshot" style="--c1:#6366f1;--c2:#0ea5e9">
+              <div class="screenshot-mock">
+                <div class="sm-bar"><span></span><span></span><span></span></div>
+                <div class="sm-content">
+                  <div class="sm-title">IPPCL</div>
+                  <div class="sm-sub">Sistema de Gestão Académica</div>
+                  <div class="sm-stats">
+                    <span>2400+ Estudantes</span>
+                    <span>180 Docentes</span>
+                    <span>34 Cursos</span>
+                  </div>
+                </div>
+                <span class="sm-emoji">🎓</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <a href="https://miguel0fernando.github.io/escola/" target="_blank" class="overlay-btn">Ver Demo</a>
+              <a href="https://github.com/miguel0fernando/escola" target="_blank" class="overlay-btn">GitHub</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">Sistema Web</div>
+            <h3>IPPCL — Gestão Académica</h3>
+            <p>Plataforma académica digital para o Instituto Politécnico do Cabinda. Notas, matrículas, horários, turmas e comunicação institucional integrada.</p>
+            <div class="card-techs">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- OFICINA -->
+        <article class="project-card reveal" data-cat="system">
+          <div class="card-image">
+            <div class="card-placeholder card-screenshot" style="--c1:#f97316;--c2:#ef4444">
+              <div class="screenshot-mock">
+                <div class="sm-bar"><span></span><span></span><span></span></div>
+                <div class="sm-content">
+                  <div class="sm-title">3YC AFRICANAS</div>
+                  <div class="sm-sub">Gestão de Oficina Mecânica</div>
+                  <div class="sm-stats">
+                    <span>Dashboard</span>
+                    <span>Frota</span>
+                    <span>Relatórios</span>
+                  </div>
+                </div>
+                <span class="sm-emoji">🔧</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <a href="https://miguel0fernando.github.io/oficina/" target="_blank" class="overlay-btn">Ver Demo</a>
+              <a href="https://github.com/miguel0fernando/oficina" target="_blank" class="overlay-btn">GitHub</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">Sistema Web</div>
+            <h3>3YC Africanas — Oficina</h3>
+            <p>Sistema premium de gestão para oficinas mecânicas. Dashboard interativo, controlo de frotas, manutenções, diagnósticos e gestão de equipa.</p>
+            <div class="card-techs">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Chart.js</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- TRANSPORTE -->
+        <article class="project-card reveal" data-cat="system">
+          <div class="card-image">
+            <div class="card-placeholder card-screenshot" style="--c1:#10b981;--c2:#06b6d4">
+              <div class="screenshot-mock">
+                <div class="sm-bar"><span></span><span></span><span></span></div>
+                <div class="sm-content">
+                  <div class="sm-title">TransAngola</div>
+                  <div class="sm-sub">Transportes Públicos de Luanda</div>
+                  <div class="sm-stats">
+                    <span>48 Linhas</span>
+                    <span>312 Veículos</span>
+                    <span>1.4M Pass./dia</span>
+                  </div>
+                </div>
+                <span class="sm-emoji">🚌</span>
+              </div>
+            </div>
+            <div class="card-overlay">
+              <a href="https://miguel0fernando.github.io/transporte/" target="_blank" class="overlay-btn">Ver Demo</a>
+              <a href="https://github.com/miguel0fernando/transporte" target="_blank" class="overlay-btn">GitHub</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">Sistema Web</div>
+            <h3>TransAngola — Transportes</h3>
+            <p>Plataforma integrada de monitoramento e gestão de frotas de transportes públicos de Luanda. Rastreamento GPS em tempo real, horários e ocorrências.</p>
+            <div class="card-techs">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Maps API</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="projects-cta reveal">
+        <a href="https://github.com/miguel0fernando" target="_blank" class="btn btn-outline">
+          Ver mais no GitHub
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Serviços</div>
+        <h2 class="section-title">O que posso <span class="accent">fazer por si</span></h2>
+        <p class="section-desc">Soluções web completas, do design ao deployment.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🌐</div>
+          <h3>Websites Profissionais</h3>
+          <p>Criação de websites modernos, responsivos e otimizados para SEO que representam a sua marca com excelência.</p>
+          <ul class="service-list">
+            <li>Landing Pages</li>
+            <li>Sites Institucionais</li>
+            <li>Portfólios Online</li>
+            <li>Blogs & Notícias</li>
+          </ul>
+        </div>
+        <div class="service-card reveal featured-service">
+          <div class="featured-badge">Popular</div>
+          <div class="service-icon">⚙️</div>
+          <h3>Sistemas Web</h3>
+          <p>Desenvolvimento de aplicações web robustas com painéis administrativos, autenticação e funcionalidades avançadas.</p>
+          <ul class="service-list">
+            <li>Sistemas de Gestão</li>
+            <li>Dashboards Analíticos</li>
+            <li>Portais Web</li>
+            <li>Plataformas E-Commerce</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🗄️</div>
+          <h3>Integração de Base de Dados</h3>
+          <p>Integração e gestão de bases de dados MySQL, com API RESTful e arquitetura escalável.</p>
+          <ul class="service-list">
+            <li>Design de Base de Dados</li>
+            <li>API REST</li>
+            <li>Migração de Dados</li>
+            <li>Optimização de Queries</li>
+          </ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🔧</div>
+          <h3>Manutenção & Otimização</h3>
+          <p>Suporte contínuo, atualizações de segurança e otimização de performance para sites já existentes.</p>
+          <ul class="service-list">
+            <li>Otimização de Velocidade</li>
+            <li>Correção de Bugs</li>
+            <li>Atualizações de Segurança</li>
+            <li>Backup & Recuperação</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Testemunhos</div>
+        <h2 class="section-title">O que dizem os <span class="accent">clientes</span></h2>
+      </div>
+      <div class="testimonials-slider reveal">
+        <div class="slider-track" id="sliderTrack">
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"O Miguel entregou um sistema web completo que transformou a nossa operação. A qualidade do código e o design são excepcionais. Profissional, pontual e com ótima comunicação."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">JM</div>
+              <div>
+                <strong>João Mateus</strong>
+                <span>CEO, TechAngola</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Contratei o Miguel para criar o website da nossa clínica com sistema de agendamento. O resultado superou todas as expectativas. Nossos clientes adoram a facilidade de uso."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">AM</div>
+              <div>
+                <strong>Ana Mendes</strong>
+                <span>Diretora, Clínica VidaSaúde</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Trabalhar com o Miguel foi uma experiência excelente. Ele desenvolveu o nosso e-commerce do zero e o sistema de gestão de inventário. Performance incrível e código limpo."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RL</div>
+              <div>
+                <strong>Ricardo Lima</strong>
+                <span>Fundador, LojaMais</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"O portfólio que o Miguel criou para a nossa empresa de arquitetura gerou clientes internacionais. Visual impressionante e carregamento ultra-rápido. Recomendo muito!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">CS</div>
+              <div>
+                <strong>Carlos Santos</strong>
+                <span>Arquiteto, Santos & Associados</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Contacto</div>
+        <h2 class="section-title">Vamos <span class="accent">trabalhar juntos</span></h2>
+        <p class="section-desc">Pronto para transformar a sua ideia em realidade digital.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:Miguelavelinofernando@gmail.com">Miguelavelinofernando@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📱</div>
+            <div>
+              <strong>WhatsApp / Telefone</strong>
+              <a href="https://wa.me/244974101331" target="_blank">+244 974 101 331</a>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/miguel0fernando" target="_blank" class="social-btn github-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+
+          </div>
+          <a href="https://wa.me/244974101331?text=Olá Miguel! Gostaria de discutir um projeto web." target="_blank" class="btn btn-whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Enviar Mensagem WhatsApp
+          </a>
+        </div>
+        <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/Miguelavelinofernando@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nova mensagem do portfólio — Miguel Fernando">
+          <input type="hidden" name="_next" value="https://miguel0fernando.github.io">
+          <div class="form-group">
+            <label for="name">Nome Completo</label>
+            <input type="text" id="name" name="name" placeholder="João Silva" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="joao@empresa.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Assunto</label>
+            <input type="text" id="subject" name="subject" placeholder="Desenvolvimento de website..." required />
+          </div>
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Descreva o seu projeto..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Enviar Mensagem</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✅ Mensagem enviada! Foi enviada para o email e o WhatsApp foi aberto automaticamente.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="nav-logo" href="#hero">MF<span class="dot">.</span></a>
+          <p>Web Developer especializado em websites e sistemas web modernos com integração de base de dados.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/miguel0fernando" target="_blank" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+
+            <a href="https://wa.me/244974101331" target="_blank" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Links Rápidos</h5>
+          <ul>
+            <li><a href="#about">Sobre Mim</a></li>
+            <li><a href="#projects">Projetos</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#contact">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Serviços</h5>
+          <ul>
+            <li><a href="#services">Websites Profissionais</a></li>
+            <li><a href="#services">Sistemas Web</a></li>
+            <li><a href="#services">Integração de Base de Dados</a></li>
+            <li><a href="#services">Manutenção de Sites</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Contacto</h5>
+          <a href="mailto:Miguelavelinofernando@gmail.com">Miguelavelinofernando@gmail.com</a>
+          <a href="https://wa.me/244974101331">+244 974 101 331</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Miguel Fernando — Todos os direitos reservados</p>
+        <p>Feito com ❤️ em Angola</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
